@@ -1,0 +1,30 @@
+[
+  {
+    "title": "La manzana y el plátano aprenden a compartir",
+    "sentences": [
+      "Manzanita encontró una cesta llena de frutas.",
+      "Su amigo Platanito quería preparar una merienda.",
+      "Manzanita compartió sus frutas y juntos hicieron una fiesta de colores.",
+      "Compartir hace que la alegría crezca."
+    ],
+    "characters": [
+      "manzana",
+      "plátano"
+    ],
+    "theme": "compartir"
+  },
+  {
+    "title": "La naranja que aprendió a esperar",
+    "sentences": [
+      "Naranjita quería jugar primero en el columpio.",
+      "Su amiga Fresa estaba esperando su turno.",
+      "Naranjita respiró y esperó con paciencia.",
+      "Cuando llegó su turno, las dos jugaron felices."
+    ],
+    "characters": [
+      "naranja",
+      "fresa"
+    ],
+    "theme": "paciencia"
+  }
+]
